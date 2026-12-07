@@ -1,6 +1,4 @@
-# Trả lời bài C1: Việc đến hạn hôm nay
-
-Phân tích từng dòng sai trong diff của agent:
+Phân tích từng dòng sai trong diff:
 
 1. **`const today = now.toISOString().slice(0, 10);`**
    - **Lỗi:** Dùng `toISOString()` để lấy ngày theo múi giờ UTC thay vì dùng hàm `todayLocal(now)` lấy ngày theo giờ máy.
